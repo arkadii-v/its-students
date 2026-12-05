@@ -24,9 +24,9 @@ I materiali delle prossime lezioni verranno aggiunti qui.
 | 1 | Cos'è un agente, installazione, primo repository | VS Code, Git, GitHub e Copilot pronti |
 | 2 | Come funziona un LLM, modelli AI | Esercizi su token e schede dei modelli |
 | 3 | OpenRouter, prompt, limiti dei modelli, Copilot in modalità agente | Confronto tra modelli e prime richieste all'agente |
-| 4 | Git in pratica, Cline + OpenRouter, regole per l'agente | Repository del progetto con `AGENTS.md` |
-| 5 | Branch, mini-progetto guidato, scelta del progetto | Pull request e requisiti del progetto |
-| 6 | Sviluppo 1 e «Come controllo» | Requisito 1 funzionante |
+| 4 | Git in pratica, OpenRouter dentro Copilot, annullare le modifiche, istruzioni nascoste | Un modello di OpenRouter funzionante in Copilot |
+| 5 | Template del progetto, `AGENTS.md`, branch, mini-progetto guidato | Repository del progetto con `AGENTS.md` e due pull request |
+| 6 | Scelta del progetto, «Come controllo», sviluppo 1 | Requisiti del progetto e requisito 1 avviato |
 | 7 | Sviluppo 2 e «Sicurezza con gli agenti» | Requisito 2 funzionante |
 | 8 | Sviluppo 3, debugging, revisione tra pari | Requisito 3 e un bug corretto |
 | 9 | Rifinitura, pubblicazione, prova della presentazione | Progetto online |
@@ -55,7 +55,7 @@ Nell'ultima lezione presenti il progetto e spieghi con parole tue una parte del 
 
 ## Strumenti
 
-VS Code, Git, GitHub, GitHub Copilot Free, Cline e OpenRouter. Per il corso bastano i piani gratuiti.
+VS Code, Git, GitHub, GitHub Copilot Free e OpenRouter (dentro Copilot). Per il corso bastano i piani gratuiti.
 
 ## Regole di sicurezza
 
