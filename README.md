@@ -12,6 +12,8 @@ Il corso è pensato per chi ha le basi di Python e C++ ma poca esperienza pratic
 |---|---|---|
 | 1. Agenti e installazione | [PDF](lezione-01/L01-1_Lezione-1.pdf) | [PDF](lezione-01/L01-2_Scheda-studente.pdf) |
 | 2. Come funziona un LLM e modelli AI | [PDF](lezione-02/L02-1_Lezione-2.pdf) | [PDF](lezione-02/L02-2_Scheda-studente.pdf) |
+| 3. OpenRouter, prompt e Copilot in modalità agente | [PDF](lezione-03/L03-1_Lezione-3.pdf) | [PDF](lezione-03/L03-2_Scheda-studente.pdf) |
+| 4. Git in pratica, annullare le modifiche, istruzioni nascoste | [PDF](lezione-04/L04-1_Lezione-4.pdf) | [PDF](lezione-04/L04-2_Scheda-studente.pdf) |
 
 I materiali delle prossime lezioni verranno aggiunti qui.
 
