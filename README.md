@@ -18,7 +18,7 @@ Il corso è pensato per chi ha le basi di Python e C++ ma poca esperienza pratic
 
 I materiali delle prossime lezioni verranno aggiunti qui.
 
-**Ripasso:** [le domande dei quiz Kahoot, con le risposte](ripasso-quiz.md).
+**Ripasso:** [le domande dei quiz Kahoot, con le risposte](QUIZ.md).
 
 ## Programma
 
