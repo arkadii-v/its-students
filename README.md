@@ -14,8 +14,11 @@ Il corso è pensato per chi ha le basi di Python e C++ ma poca esperienza pratic
 | 2. Come funziona un LLM e modelli AI | [PDF](lezione-02/L02-1_Lezione-2.pdf) | [PDF](lezione-02/L02-2_Scheda-studente.pdf) |
 | 3. OpenRouter, prompt e Copilot in modalità agente | [PDF](lezione-03/L03-1_Lezione-3.pdf) | [PDF](lezione-03/L03-2_Scheda-studente.pdf) |
 | 4. Git in pratica, annullare le modifiche, istruzioni nascoste | [PDF](lezione-04/L04-1_Lezione-4.pdf) | [PDF](lezione-04/L04-2_Scheda-studente.pdf) |
+| 5. Modello del progetto, `AGENTS.md`, rami e mini-progetto | [PDF](lezione-05/L05-1_Lezione-5.pdf) | [PDF](lezione-05/L05-2_Scheda-studente.pdf) |
 
 I materiali delle prossime lezioni verranno aggiunti qui.
+
+**Ripasso:** [le domande dei quiz Kahoot, con le risposte](ripasso-quiz.md).
 
 ## Programma
 
