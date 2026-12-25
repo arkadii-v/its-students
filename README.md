@@ -15,6 +15,7 @@ Il corso è pensato per chi ha le basi di Python e C++ ma poca esperienza pratic
 | 3. OpenRouter, prompt e Copilot in modalità agente | [PDF](lezione-03/L03-1_Lezione-3.pdf) | [PDF](lezione-03/L03-2_Scheda-studente.pdf) |
 | 4. Git in pratica, annullare le modifiche, istruzioni nascoste | [PDF](lezione-04/L04-1_Lezione-4.pdf) | [PDF](lezione-04/L04-2_Scheda-studente.pdf) |
 | 5. Modello del progetto, `AGENTS.md`, rami e mini-progetto | [PDF](lezione-05/L05-1_Lezione-5.pdf) | [PDF](lezione-05/L05-2_Scheda-studente.pdf) |
+| 6. Riflessione sulle lezioni 1–5: 11 concetti chiave | [PDF](lezione-06/L06-1_Lezione-6.pdf) | [PDF](lezione-06/L06-2_Scheda-studente.pdf) |
 
 I materiali delle prossime lezioni verranno aggiunti qui.
 
