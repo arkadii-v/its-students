@@ -21,7 +21,7 @@ I materiali delle prossime lezioni verranno aggiunti qui.
 
 ## Ripasso
 
-[Le domande dei quiz Kahoot, con le risposte](QUIZ.md).
+[Le domande dei quiz, con le risposte](QUIZ.md).
 
 ## Programma
 
