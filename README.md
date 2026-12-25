@@ -2,7 +2,7 @@
 
 Questo repository contiene i materiali degli studenti del corso.
 
-In 10 lezioni da 4 ore impari a lavorare con un agente AI dentro VS Code: gli dai un compito preciso, controlli il risultato e salvi il lavoro con Git. Alla fine pubblichi un tuo progetto funzionante, con un link online.
+In 11 lezioni (4 ore ciascuna, 5 ore la lezione 6) impari a lavorare con un agente AI dentro VS Code: gli dai un compito preciso, controlli il risultato e salvi il lavoro con Git. Alla fine pubblichi un tuo progetto funzionante, con un link online.
 
 Il corso è pensato per chi ha le basi di Python e C++ ma poca esperienza pratica. Poca teoria, molta pratica, nessun voto.
 
@@ -31,11 +31,12 @@ I materiali delle prossime lezioni verranno aggiunti qui.
 | 3 | OpenRouter, prompt, limiti dei modelli, Copilot in modalità agente | Confronto tra modelli e prime richieste all'agente |
 | 4 | Git in pratica, OpenRouter dentro Copilot, annullare le modifiche, istruzioni nascoste | Un modello di OpenRouter funzionante in Copilot |
 | 5 | Template del progetto, `AGENTS.md`, branch, mini-progetto guidato | Repository del progetto con `AGENTS.md` e due pull request |
-| 6 | Scelta del progetto, «Come controllo», sviluppo 1 | Requisiti del progetto e requisito 1 avviato |
-| 7 | Sviluppo 2 e «Sicurezza con gli agenti» | Requisito 2 funzionante |
-| 8 | Sviluppo 3, debugging, revisione tra pari | Requisito 3 e un bug corretto |
-| 9 | Rifinitura, pubblicazione, prova della presentazione | Progetto online |
-| 10 | Presentazioni e prossimi passi | La tua presentazione |
+| 6 | Riflessione sulle lezioni 1–5: 11 concetti chiave con brevi video, quiz finale | `riflessione.md`: una frase per ogni concetto |
+| 7 | Scelta del progetto, «Come controllo», sviluppo 1 | Requisiti del progetto e requisito 1 avviato |
+| 8 | Sviluppo 2 e «Sicurezza con gli agenti» | Requisito 2 funzionante |
+| 9 | Sviluppo 3, debugging, revisione tra pari | Requisito 3 e un bug corretto |
+| 10 | Rifinitura, pubblicazione, prova della presentazione | Progetto online |
+| 11 | Presentazioni e prossimi passi | La tua presentazione |
 
 Il programma può cambiare durante il corso.
 
@@ -51,10 +52,7 @@ Il programma può cambiare durante il corso.
 
 ## Il progetto finale
 
-Ogni studente realizza il proprio progetto con 3 requisiti visibili e testabili, scegliendo tra:
-
-- **Web:** HTML, CSS e JavaScript, pubblicato con GitHub Pages (per esempio un quiz, un gioco o un portfolio).
-- **Arduino:** C++ nel simulatore Wokwi, condiviso con un link (per esempio un semaforo o un contatore).
+Ogni studente realizza il proprio progetto con 3 requisiti visibili e testabili: un sito web in HTML, CSS e JavaScript, pubblicato con GitHub Pages (per esempio un quiz, un gioco o un portfolio).
 
 Nell'ultima lezione presenti il progetto e spieghi con parole tue una parte del codice.
 
