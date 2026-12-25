@@ -11,6 +11,7 @@ Qui trovi le domande dei quiz già fatti in classe, con le risposte.
 | [Lezione 2](#quiz-della-lezione-2) | Domande sulla lezione 1. |
 | [Lezione 3](#quiz-della-lezione-3) | Domande sulla lezione 2 (LLM e modelli) e sulla lezione 1. |
 | [Lezione 4](#quiz-della-lezione-4) | Domande sulle lezioni 1, 2 e 3. |
+| [Lezione 5](#quiz-della-lezione-5) | Domande sulla lezione 4. |
 | [Lezione 6](#quiz-della-lezione-6) | Grande quiz sulle lezioni 1–5. |
 
 ## Quiz della lezione 2
@@ -593,6 +594,203 @@ Domande sulle lezioni 1, 2 e 3.
 <details><summary>Risposta</summary>
 
 **B) Il modello rilegge tutta la chat ogni volta** — Il modello rilegge tutta la chat a ogni messaggio. Chat lunga: più lenta, più cara, più confusa.
+
+</details>
+
+## Quiz della lezione 5
+
+Domande sulla lezione 4.
+
+**1. Hai cliccato «Keep», ma non hai fatto commit. Come torni indietro?**
+
+- A) Chiudi VS Code
+- B) Source Control → Discard Changes
+- C) git pull
+- D) Crei un nuovo repository
+
+<details><summary>Risposta</summary>
+
+**B) Source Control → Discard Changes** — Source Control, Discard Changes. Il file torna all'ultimo commit.
+
+</details>
+
+**2. Il testo di un link è uguale, ma l'indirizzo è cambiato. Che cosa fai?**
+
+- A) Keep
+- B) Undo
+- C) Commit subito
+- D) Lo ignori
+
+<details><summary>Risposta</summary>
+
+**B) Undo** — Nessuno lo ha chiesto, e può essere un sito falso.
+
+</details>
+
+**3. Perché un compito dell'agente può usare 10–20 richieste?**
+
+- A) Internet è lento
+- B) Il modello è lento
+- C) Ogni passo dell'agente è una richiesta
+- D) Copilot ripete le domande
+
+<details><summary>Risposta</summary>
+
+**C) Ogni passo dell'agente è una richiesta** — Ogni giro (pensa, agisce, osserva) è una richiesta al modello.
+
+</details>
+
+**4. «Quanti file ci sono nella cartella?» Chi legge davvero la cartella?**
+
+- A) OpenRouter
+- B) VS Code
+- C) Il modello
+- D) GitHub
+
+<details><summary>Risposta</summary>
+
+**B) VS Code** — Il modello chiede lo strumento, il programma lo usa davvero.
+
+</details>
+
+**5. Il progetto è già su questo PC. Prima di lavorare fai…**
+
+- A) Clone
+- B) Pull
+- C) Discard Changes
+- D) Un repository nuovo
+
+<details><summary>Risposta</summary>
+
+**B) Pull** — Il clone serve solo la prima volta su un computer.
+
+</details>
+
+**6. Hai cliccato «Keep»: la modifica è già nella cronologia.**
+
+- A) Vero
+- B) Falso
+
+<details><summary>Risposta</summary>
+
+**B) Falso** — Keep la mette nel file. Solo il commit la salva nella cronologia.
+
+</details>
+
+**7. Perché un'istruzione nascosta in un file può funzionare?**
+
+- A) Al modello arriva tutto come un unico testo
+- B) Il modello è cattivo
+- C) Il file è troppo grande
+- D) Internet è lento
+
+<details><summary>Risposta</summary>
+
+**A) Al modello arriva tutto come un unico testo** — Richiesta, file e pagine web arrivano come un unico testo. Il modello non sa chi ha scritto ogni riga.
+
+</details>
+
+**8. Dove si può nascondere una prompt injection?**
+
+- A) Da nessuna parte
+- B) Solo nella password
+- C) Solo nelle immagini
+- D) In file, pagine web, email
+
+<details><summary>Risposta</summary>
+
+**D) In file, pagine web, email** — In un file, una pagina web, una email, un commento nel codice.
+
+</details>
+
+**9. Dove incolli la chiave API di OpenRouter?**
+
+- A) In una nota sul telefono
+- B) Nella chat di Copilot
+- C) Solo nel campo di VS Code
+- D) Nel file README.md
+
+<details><summary>Risposta</summary>
+
+**C) Solo nel campo di VS Code** — Solo nel campo di VS Code, Manage Language Models. Mai in una chat, in un file o sul telefono.
+
+</details>
+
+**10. Vuoi annullare una sola modifica nel file, non le altre. Come fai?**
+
+- A) Mouse sopra la modifica → Undo
+- B) Chiudi VS Code
+- C) Discard Changes
+- D) git pull
+
+<details><summary>Risposta</summary>
+
+**A) Mouse sopra la modifica → Undo** — Passate il mouse sopra quella modifica e cliccate Undo. Le altre restano.
+
+</details>
+
+**11. Cambi modello: che cosa resta uguale?**
+
+- A) Il risultato
+- B) Il numero di passi
+- C) Il metodo: compito, diff, Keep o Undo, commit
+- D) La velocità
+
+<details><summary>Risposta</summary>
+
+**C) Il metodo: compito, diff, Keep o Undo, commit** — Il metodo. Velocità, passi e risultato cambiano.
+
+</details>
+
+**12. Che cosa fa «git pull»?**
+
+- A) Scarica le novità da GitHub al PC
+- B) Cancella l'ultimo commit
+- C) Crea un repository nuovo
+- D) Invia i commit a GitHub
+
+<details><summary>Risposta</summary>
+
+**A) Scarica le novità da GitHub al PC** — Scarica le novità da GitHub al vostro computer.
+
+</details>
+
+**13. `In «git log», che cosa vuol dire «HEAD -> main»?`**
+
+- A) Un conflitto
+- B) La cartella Documenti
+- C) Il primo commit
+- D) Dove sei tu: l'ultima versione sul PC
+
+<details><summary>Risposta</summary>
+
+**D) Dove sei tu: l'ultima versione sul PC** — Dove siete voi: l'ultima versione sul computer. `origin/main` è quella di GitHub.
+
+</details>
+
+**14. Per l'agente in Copilot serve un modello che…**
+
+- A) Sa usare gli strumenti (tools)
+- B) È solo in inglese
+- C) È il più grande
+- D) Costa di più
+
+<details><summary>Risposta</summary>
+
+**A) Sa usare gli strumenti (tools)** — Sa usare gli strumenti. Senza strumenti non può leggere né modificare i file.
+
+</details>
+
+**15. `In un conflitto, che cosa c'è tra <<<<<<< e =======?`**
+
+- A) La tua versione, quella del PC
+- B) La versione di GitHub
+- C) Un commento HTML
+- D) Un errore di Python
+
+<details><summary>Risposta</summary>
+
+**A) La tua versione, quella del PC** — La vostra versione. Tra `=======` e `>>>>>>>` c'è quella di GitHub. Se lo vedete: chiamate il docente.
 
 </details>
 
